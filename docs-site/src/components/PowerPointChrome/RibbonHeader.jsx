@@ -15,7 +15,8 @@ import {
   Github,
   Play,
   Layers,
-  Sparkles
+  Sparkles,
+  BarChart3
 } from 'lucide-react';
 
 export default function RibbonHeader() {
@@ -25,6 +26,7 @@ export default function RibbonHeader() {
   const tabs = [
     { title: 'Overview', href: '/docs', icon: FileText },
     { title: 'Installation', href: '/docs/installation', icon: Terminal },
+    { title: 'Capabilities', href: '/docs/capabilities', icon: BarChart3 },
     { title: 'API Reference', href: '/docs/api-reference', icon: Code2 },
   ];
 

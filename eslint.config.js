@@ -7,7 +7,12 @@ module.exports = [
       'node_modules/**',
       'dist/**',
       'coverage/**',
-      'benchmarks/results/**',
+      'benchmarks/**',
+      'docs-site/**',
+      'showcase/**',
+      'scripts/**',
+      '*.config.js',
+      '*.config.mjs',
     ],
   },
   {
