@@ -1,6 +1,6 @@
 {
   "name": "node-pptx-templater",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "High-performance, pure JavaScript PowerPoint (PPTX) OpenXML & Flat OPC template engine for Node.js, Express, Fastify, AWS Lambda, and edge runtimes. Dynamically create and update PPTX templates with zero Microsoft Office dependencies.",
   "main": "./src/index.js",
   "module": "./src/index.mjs",
@@ -180,7 +180,7 @@
   },
   "homepage": "https://node-pptx-templater.pages.dev",
   "engines": {
-    "node": ">=20.12.0"
+    "node": ">=18.0.0"
   },
   "dependencies": {
     "chalk": "^4.1.2",

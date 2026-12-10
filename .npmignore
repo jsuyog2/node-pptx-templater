@@ -1,0 +1,37 @@
+# Source files (not needed in published package - users consume dist/)
+src/
+
+# Development files
+tests/
+benchmarks/
+docs/
+docs-site/
+showcase/
+scripts/
+.agent/
+.vscode/
+.git/
+.github/
+
+# Config files not needed in package
+.eslint.config.js
+.prettierrc.json
+tsconfig.json
+tsup.config.ts
+vitest.config.js
+.npmrc
+.gitignore
+.gitattributes
+
+# Large template files
+src/templates/defaultMapGeoCache.xml
+
+# Build artifacts (only dist/ should be included)
+*.log
+*.tgz
+
+# IDE/Editor files
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

@@ -5,6 +5,9 @@ export default defineConfig({
   format: ['cjs', 'esm'],
   dts: false,
   splitting: false,
-  sourcemap: true,
+  sourcemap: false,
   clean: true,
+  minify: true,
+  treeshake: true,
+  external: ['chalk', 'commander', 'fast-xml-parser', 'fs-extra', 'jszip', 'ora'],
 });

@@ -61,7 +61,7 @@ function getMemoryUsage() {
 async function runBenchmarks() {
   console.log('⚡ PowerPoint XML Folder vs ZIP Template Benchmarks')
   console.log('===================================================')
-  
+
   await setup()
 
   const results = {
@@ -71,7 +71,7 @@ async function runBenchmarks() {
 
   // ── 1. Startup/Load Time ───────────────────────────────────────────
   console.log('\n⏱️  Running startup (load template) benchmarks...')
-  
+
   // Warmup
   for (let i = 0; i < 5; i++) {
     await PPTXTemplater.load(ZIP_TEMPLATE)
@@ -98,7 +98,7 @@ async function runBenchmarks() {
 
   // ── 2. Memory Usage ────────────────────────────────────────────────
   console.log('\n💾 Measuring heap memory consumption...')
-  
+
   const memBefore = getMemoryUsage()
   const zipTemplates = []
   for (let i = 0; i < 20; i++) {
@@ -106,7 +106,7 @@ async function runBenchmarks() {
   }
   const memAfterZip = getMemoryUsage()
   results.zip.memoryUsedMb = +(memAfterZip - memBefore).toFixed(3)
-  
+
   // Clear references
   zipTemplates.length = 0
   if (global.gc) global.gc()
